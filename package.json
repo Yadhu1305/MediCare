@@ -1,0 +1,26 @@
+{
+  "name": "medicare",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yadhu1305/MediCare.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Yadhu1305/MediCare/issues"
+  },
+  "homepage": "https://github.com/Yadhu1305/MediCare#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "json-server": "^1.0.0-beta.5"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Demo Care Hospital",
+  "address": "Main Road, Calicut, Kerala",
+  "lat": 11.2605,
+  "lon": 75.779,
+  "isOpen": true,
+  "services": [
+    "Emergency",
+    "ICU",
+    "OPD",
+    "Pharmacy",
+    "Laboratory"
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Anil Kumar",
+      "specialization": "Cardiologist"
+    },
+    {
+      "name": "Dr. Priya Menon",
+      "specialization": "General Physician"
+    }
+  ]
+}
